@@ -1,0 +1,14 @@
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\bin\Debug\net8.0\TemplateDesignPattern.exe
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\bin\Debug\net8.0\TemplateDesignPattern.deps.json
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\bin\Debug\net8.0\TemplateDesignPattern.runtimeconfig.json
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\bin\Debug\net8.0\TemplateDesignPattern.dll
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\bin\Debug\net8.0\TemplateDesignPattern.pdb
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\obj\Debug\net8.0\TemplateDesignPattern.GeneratedMSBuildEditorConfig.editorconfig
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\obj\Debug\net8.0\TemplateDesignPattern.AssemblyInfoInputs.cache
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\obj\Debug\net8.0\TemplateDesignPattern.AssemblyInfo.cs
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\obj\Debug\net8.0\TemplateDesignPattern.csproj.CoreCompileInputs.cache
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\obj\Debug\net8.0\TemplateDesignPattern.dll
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\obj\Debug\net8.0\refint\TemplateDesignPattern.dll
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\obj\Debug\net8.0\TemplateDesignPattern.pdb
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\obj\Debug\net8.0\TemplateDesignPattern.genruntimeconfig.cache
+D:\RUPP_Y4\S2_sls\TemplateDesignPattern\TemplateDesignPattern\obj\Debug\net8.0\ref\TemplateDesignPattern.dll

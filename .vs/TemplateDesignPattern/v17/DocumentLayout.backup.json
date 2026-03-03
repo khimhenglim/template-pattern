@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\RUPP_Y4\\S2_sls\\TemplateDesignPattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{65C4B00E-B5CA-49A2-9477-FE7A0438D2CB}|TemplateDesignPattern\\TemplateDesignPattern.csproj|d:\\rupp_y4\\s2_sls\\templatedesignpattern\\templatedesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C4B00E-B5CA-49A2-9477-FE7A0438D2CB}|TemplateDesignPattern\\TemplateDesignPattern.csproj|solutionrelative:templatedesignpattern\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C4B00E-B5CA-49A2-9477-FE7A0438D2CB}|TemplateDesignPattern\\TemplateDesignPattern.csproj|d:\\rupp_y4\\s2_sls\\templatedesignpattern\\templatedesignpattern\\nescafecoffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C4B00E-B5CA-49A2-9477-FE7A0438D2CB}|TemplateDesignPattern\\TemplateDesignPattern.csproj|solutionrelative:templatedesignpattern\\nescafecoffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C4B00E-B5CA-49A2-9477-FE7A0438D2CB}|TemplateDesignPattern\\TemplateDesignPattern.csproj|d:\\rupp_y4\\s2_sls\\templatedesignpattern\\templatedesignpattern\\brucoffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C4B00E-B5CA-49A2-9477-FE7A0438D2CB}|TemplateDesignPattern\\TemplateDesignPattern.csproj|solutionrelative:templatedesignpattern\\brucoffee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{65C4B00E-B5CA-49A2-9477-FE7A0438D2CB}|TemplateDesignPattern\\TemplateDesignPattern.csproj|d:\\rupp_y4\\s2_sls\\templatedesignpattern\\templatedesignpattern\\coffeetemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{65C4B00E-B5CA-49A2-9477-FE7A0438D2CB}|TemplateDesignPattern\\TemplateDesignPattern.csproj|solutionrelative:templatedesignpattern\\coffeetemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NescafeCoffee.cs",
+              "DocumentMoniker": "D:\\RUPP_Y4\\S2_sls\\TemplateDesignPattern\\TemplateDesignPattern\\NescafeCoffee.cs",
+              "RelativeDocumentMoniker": "TemplateDesignPattern\\NescafeCoffee.cs",
+              "ToolTip": "D:\\RUPP_Y4\\S2_sls\\TemplateDesignPattern\\TemplateDesignPattern\\NescafeCoffee.cs*",
+              "RelativeToolTip": "TemplateDesignPattern\\NescafeCoffee.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:59:20.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BruCoffee.cs",
+              "DocumentMoniker": "D:\\RUPP_Y4\\S2_sls\\TemplateDesignPattern\\TemplateDesignPattern\\BruCoffee.cs",
+              "RelativeDocumentMoniker": "TemplateDesignPattern\\BruCoffee.cs",
+              "ToolTip": "D:\\RUPP_Y4\\S2_sls\\TemplateDesignPattern\\TemplateDesignPattern\\BruCoffee.cs*",
+              "RelativeToolTip": "TemplateDesignPattern\\BruCoffee.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:58:38.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CoffeeTemplate.cs",
+              "DocumentMoniker": "D:\\RUPP_Y4\\S2_sls\\TemplateDesignPattern\\TemplateDesignPattern\\CoffeeTemplate.cs",
+              "RelativeDocumentMoniker": "TemplateDesignPattern\\CoffeeTemplate.cs",
+              "ToolTip": "D:\\RUPP_Y4\\S2_sls\\TemplateDesignPattern\\TemplateDesignPattern\\CoffeeTemplate.cs*",
+              "RelativeToolTip": "TemplateDesignPattern\\CoffeeTemplate.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:57:09.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\RUPP_Y4\\S2_sls\\TemplateDesignPattern\\TemplateDesignPattern\\Program.cs",
+              "RelativeDocumentMoniker": "TemplateDesignPattern\\Program.cs",
+              "ToolTip": "D:\\RUPP_Y4\\S2_sls\\TemplateDesignPattern\\TemplateDesignPattern\\Program.cs*",
+              "RelativeToolTip": "TemplateDesignPattern\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T07:56:46.556Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
